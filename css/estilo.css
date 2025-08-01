@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Source Sans Pro', sans-serif;
+    text-decoration: none;
+}
+
+/*Menus------------------------------------------------*/
+
+#menus {
+    background-color: #00CAD1;
+    padding: 5px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#menus img {
+    width: 150px;
+}
+
+#menus ul li {
+    display: inline;
+    padding-left: 15px;
+}
+
+#menus ul li a {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/*Banner------------------------------------------------*/
+
+#banner {
+    background-image: url('../assets/recepcao.png');
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+
+}
+
+#banner h1 {
+    color: #fff;
+    padding-left: 20px;
+    font-size: 70px;
+    font-weight: 500;
+
+}
+
+/*Sobre------------------------------------------------*/
+
+#sobre{
+    margin: 60px 0 40px 0;
+}
+
+.cont-sobre, .cont-especi, #contato{/*Formatação de especialidades, e contato*/
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+.cont-sobre h2, .cont-especi h2, #contato h2{/*Formatação de especialidades, e contato*/
+    font-size: 36px;
+    color: #838283;
+    margin-bottom: 30px;
+}
+
+.cont-sobre p, .cont-especi p, #contato p{/*Formatação de especialidades, e contato*/
+    font-size: 28px;
+    color: #838283;
+}
+
+.cont-aqui{
+    width: 80%;
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+}
+
+.cont-aqui img{
+    width: 360px;
+}
+
+.aqui-texto{
+    padding: 40px 0 0 20px;
+}
+
+.aqui-texto h2{
+    font-size: 32px;
+    color: #838283;
+}
+
+.aqui-texto ul{
+    padding: 20px 0 0 40px;
+}
+
+.aqui-texto ul li{
+    font-size: 28px;
+    color: #838283;
+}
+
+/*Especialidades------------------------------------------------*/
+
+.cont-especi-fig{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 60px;
+}
+
+.cont-especi-fig figure{
+    box-shadow: 0 0 20px #838283;
+}
+
+.cont-especi-fig img{
+    width: 470px;
+}
+
+.cont-especi-fig figcaption{
+    text-align: center;
+    font-size: 28px;
+    padding: 10px;
+    color: #838283;
+}
+
+.horarios{
+    width: 100%;
+    height: 70px;
+    margin: 60px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.horarios a{
+    color: #fff;
+    background-color: #00CAD1;
+    font-size: 28px;
+    padding: 15px 30px;
+    
+}
+
+/*Contato------------------------------------------------*/
+
+#contato h2, #contato p{
+    margin-bottom: 20px;
+}
+
+#contato span{
+    font-weight: bold;
+}
+
+/*Rodapé------------------------------------------------*/
+
+footer{
+    width: 100%;
+    margin-top: 90px;
+    padding: 10px 0;
+    background-color: #0C6E71;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer figure{
+    margin-top: 30px;
+}
+
+footer div p{
+    color: #fff;
+    margin-bottom: 30px;
+    font-size: 24px;
+    text-align: center;
+}
+
+/*Medias Queries------------------------------------------------*/
+
+@media (max-width:430px) {
+    #menus{
+        display: flex;
+        flex-direction: column;
+    }
+}
