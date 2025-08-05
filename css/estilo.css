@@ -31,6 +31,10 @@
     font-weight: 600;
 }
 
+#menus ul li a:hover{
+    color: #767676;
+}
+
 /*Banner------------------------------------------------*/
 
 #banner {
@@ -113,10 +117,11 @@
 
 .cont-especi-fig figure{
     box-shadow: 0 0 20px #838283;
+    margin: 0 20px;
 }
 
 .cont-especi-fig img{
-    width: 470px;
+    width: 100%;
 }
 
 .cont-especi-fig figcaption{
@@ -176,11 +181,174 @@ footer div p{
     text-align: center;
 }
 
-/*Medias Queries------------------------------------------------*/
+/*Medias Queries Smartphone-----------------------------------------------*/
 
-@media (max-width:430px) {
+@media (max-width: 430px) {
     #menus{
         display: flex;
         flex-direction: column;
+        align-items: center;
     }
+
+    #menus ul{
+        border-top:1px solid #767676;
+        padding: 7px 0;
+    }
+
+    #menus ul li{
+        padding: 0 20px;
+    }
+
+    #banner{
+        height: 200px;
+    }
+
+    #banner h1{
+        font-size: 28px;
+    }
+
+    .cont-sobre h2{
+        font-size: 28px;
+    }
+
+    #sobre p{
+        font-size: 16px;
+    }
+
+    .cont-aqui{
+        width: 95%;
+    }
+
+    .cont-aqui img{
+        display: none;
+    }
+
+    .aqui-texto h2{
+        font-size: 18px;
+        font-weight: normal;
+        text-align: center;
+    }
+
+    .aqui-texto ul li{
+        font-size: 16px;
+    }
+
+    .cont-especi h2{
+        font-size: 18px;
+    }
+
+    .cont-especi p{
+        font-size: 17px;
+    }
+
+    .cont-especi-fig{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cont-especi-fig figure{
+        margin: 0 35px 35px 35px;
+    }
+
+    .horarios{
+        margin: 20px 0;
+    }
+
+    .horarios a{
+    height: 45px;
+    font-size: 20px;
+    padding: 10px 20px;
+    margin-bottom: 30px;
+    }
+
+    #contato h2{
+        font-size: 24px;
+        
+    }
+
+    #contato p{
+        font-size: 16px;
+    }
+
+    footer figure img{
+        width: 120px;
+    }
+
+    footer div p{
+        font-size: 16px;
+    }
+}
+
+/*Medias Queries Tablets-----------------------------------------------*/
+
+@media (min-width: 431px) and (max-width:768px){
+    #banner{
+        height: 350px;
+    }
+
+    #banner h1{
+        font-size: 38px;
+    }
+
+    .cont-sobre h2{
+        font-size: 28px;
+    }
+    .cont-sobre p{
+        font-size: 18px;
+    }
+
+    .cont-aqui img{
+        display: none;
+    }
+
+    .aqui-texto h2{
+        font-size: 20px;
+        text-align: center;
+        font-weight: normal;
+    }
+
+    .aqui-texto ul li{
+        font-size: 18px;
+    }
+
+    .cont-especi h2{
+        font-size: 20px;
+    }
+
+    .cont-especi p{
+        font-size: 18px;
+    }
+
+    .cont-especi-fig{
+       flex-wrap: wrap;
+    }
+
+    .cont-especi-fig figure{
+        width: 330px;
+        margin-bottom: 30px;
+    }
+
+    .cont-especi-fig figcaption{
+        font-size: 24px;
+    }
+    
+    .horarios{
+        height: 50px;
+        margin: 0 0 30px 0;
+    }
+    
+    .horarios a{
+        font-size: 20px;
+        padding: 10px 20px;
+    }
+
+    #contato h2{
+        font-size: 28px;
+    }
+
+    #contato p{
+        font-size: 20px;
+    }
+
+   
 }
